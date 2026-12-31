@@ -1,0 +1,7 @@
+python-dotenv==1.2.1
+requests==2.32.5
+paramiko==4.0.0
+smbprotocol==1.15.0
+pyodbc==5.3.0
+pandas==2.3.3
+openpyxl==3.1.5
